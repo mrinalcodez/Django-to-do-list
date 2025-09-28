@@ -1,0 +1,13 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<div>
+    <form method="POST" action="">
+        {% csrf_token %}
+        {{room_form.as_p}}
+        <input type="SUBMIT" value="submit" />
+    </form>
+</div>
+
+{% endblock %}
